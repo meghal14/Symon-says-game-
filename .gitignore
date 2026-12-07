@@ -1,0 +1,5 @@
+Model_integration/.env
+Model_integration/.venv/
+Model_integration/__pycache__/
+__pycache__/
+*.py[cod]
